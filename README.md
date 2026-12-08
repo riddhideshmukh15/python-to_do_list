@@ -63,7 +63,10 @@ Through this project, I practiced Python fundamentals such as lists, dictionarie
 
 ---
 
-**Project Type:** Beginner Python Project  
+**Project Type:** Beginner Python Project 
+
 **Language:** Python
+
+
 #Author
 **Riddhi Deshmukh**
